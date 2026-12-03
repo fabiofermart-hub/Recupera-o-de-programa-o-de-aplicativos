@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz interativo sobre a história das Copas do Mundo com foco na Seleção Brasileira.">
+    <title>Quiz das Copas do Mundo - Seleção Brasileira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Quiz das Copas do Mundo</h1>
+            <p>Especial Seleção Brasileira — Desafio Progressivo</p>
+            <p>Feito por: FABIO FECHER</p>
+        </header>
+
+        <section id="tela-inicio">
+            <article class="boas-vindas">
+                <h2>Você conhece a história da Seleção?</h2>
+                <p>Responda ás 8 perguntas que ficam mais difíceis a cada rodada. Teste seus conhecimentos sobre títulos, artilheiros e momentos históricos!</p>
+                <ul class="regras-lista">
+                    <li>8 níveis de dificuldade</li>
+                    <li>Feedback imediato a cada resposta</li>
+                    <li>Pontuação final personalizada</li>
+                </ul>
+            </article>
+            <button type="button" id="btn-comecar" class="btn-acao">Começar Quiz</button>
+        </section>
+
+        <section id="tela-quiz" class="escondido" aria-live="polite">
+            <div class="info-topo">
+                <span id="contador">Pergunta 1 de 8</span>
+                <span id="nivel" class="badge">Nível 1: Aquecimento</span>
+            </div>
+
+            <progress id="barra-progresso" value="1" max="8"></progress>
+
+            <article class="caixa-pergunta">
+                <h2 id="pergunta">Carregando pergunta...</h2>
+                <div id="opcoes" class="lista-opcoes" role="group" aria-label="Opções de resposta"></div>
+            </article>
+
+            <button type="button" id="btn-proxima" class="btn-acao escondido">Próxima Pergunta</button>
+        </section>
+
+        <section id="tela-resultado" class="escondido" aria-live="polite">
+            <h2>Fim de Jogo!</h2>
+            <div class="resumo-final">
+                <p id="texto-pontuacao"></p>
+                <p id="mensagem-final"></p>
+            </div>
+            <button type="button" id="btn-reiniciar" class="btn-acao">Jogar Novamente</button>
+        </section>
+
+        <footer>
+            <p>Trabalho do Senai — Progamação de aplicativos</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
